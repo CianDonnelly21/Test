@@ -1,3 +1,5 @@
+import random
+
 class Artist:
     def __init__(self, name, date_of_birth, country):
         self.name = name
@@ -55,7 +57,20 @@ class Playlist:
     def add_song(self, song):
         self.list_of_songs.append(song)
 
-# Example
+    def print_all_song(self):
+        for song in self.list_of_songs:
+            print(song.song_title)
+
+    def sort_playlist(self, order='ASC'):
+        if order == 'ASC':
+            self.list_of_songs.sort(key = lambda song: song.song_title)
+        elif order == 'DES':
+            self.list_of_songs.sort(key = lambda song: song.song_title, reverse = True)
+
+    def shuffle_playlist(self):
+        random.shuffle(self.list_of_songs)
+
+# Example For Testing
 artist = Artist('Cian', '2005', 'Ireland')
 
 album = Album('Cya', 'Cian', 2026)
