@@ -56,7 +56,7 @@ class Playlist:
         self.list_of_songs.append(song)
 
 # Example
-artist = Artist('Cian', '1988', 'Ireland')
+artist = Artist('Cian', '2005', 'Ireland')
 
 album = Album('Cya', 'Cian', 2026)
 song1 = Song('Hello', 'Cian', 2027)

@@ -106,6 +106,5 @@ class TestClass(unittest.TestCase):
 
         self.assertEqual(len(playlist.list_of_songs), 1)
 
-
 if __name__ == "__main__":
     unittest.main()
